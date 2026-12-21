@@ -25,6 +25,7 @@ This folder contains Pack4Brand-specific operating context migrated from Notion.
 
 ## Project history and collaboration context
 
+- [Current project dashboard source snapshot](current-project-dashboard-source.md)
 - [Project origin brief](project-origin-brief.md)
 - [AI collaboration memory](ai-collaboration-memory.md)
 - [Materials and review discipline](materials-and-review-discipline.md)
