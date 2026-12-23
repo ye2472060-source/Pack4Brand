@@ -20,7 +20,7 @@ Project documentation index. Read `PROJECT_STATUS.md` first for current executio
 
 ## Research and assets
 
-- [Research deliverables](research/README.md) — dated market, customer, competitor and keyword research (migration in progress)
+- [Research deliverables](research/README.md) — 14 migrated CSV tables; five narrative Markdown source files remain to be checked against the local backup
 - [Media index](MEDIA_INDEX.md) — source references, asset handling and verification status
 
 ## Operations and history
@@ -33,4 +33,4 @@ Project documentation index. Read `PROJECT_STATUS.md` first for current executio
 - Keep Pack4Brand-specific materials in this repository.
 - Keep Notion as a compact project dashboard, not a parallel full project workspace.
 - Separate confirmed decisions, hypotheses, pending verification and historical snapshots.
-- Never delete an original Notion attachment or source page until its repository copy and links have been verified and the user has approved the cleanup.
+- Never delete an original source page or attachment until its repository copy and links have been verified and the user has approved the cleanup.
