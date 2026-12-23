@@ -2,6 +2,8 @@
 
 # Pack4Brand｜建站技术基础与部署架构理解
 
+> **参考资料而非当前架构说明。** 本文中的 VPS、LEMP、WordPress 迁移流程是技术学习材料，不代表 Pack4Brand 当前实际部署。当前已知状态：WordPress + Elementor + Astra 重建，Local WP 包通过 FTP 上传服务器但尚未完全跑通；未来页面构建路线未定。请以 [PROJECT_STATUS.md](PROJECT_STATUS.md) 为准。
+
 > Imported from Notion. This snapshot preserves Notion-flavored Markdown and embedded media references. For media, open the source Notion page if a notion-file-block reference cannot be rendered in GitHub.
 
 <callout icon="🧭" color="blue_bg">
