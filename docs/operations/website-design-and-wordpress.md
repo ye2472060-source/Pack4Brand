@@ -8,7 +8,11 @@
 <b>模块用途：</b> 网站信息架构、视觉设计、HTML 原型、WordPress 导入与页面验收。当前实际执行状态以本页最新进展为准。
 </callout>
 
-## 01｜当前实施状态
+<callout icon="⚠️" color="gray_bg">
+<b>当前实施状态（Avery 于 2026-12-23 确认）：</b> HTML 页面仅为设计原型。Grok Bot 根据原型使用 WordPress + Elementor + Astra 重建网站；Local WP 包已通过 FTP 上传到服务器，但服务器端尚未完全跑通，页面也未全部完成。用户对当前方案后续新建页面的工作量有顾虑，长期建站/平台路线尚未决定。不要把 HTML 原型描述为生产站，也不要将下方旧 WordPress.com staging、VPS/LEMP 方案当作当前事实或执行指令。
+</callout>
+
+## 01｜历史状态记录（截至 2026-12-14，已过期）
 
 <callout icon="g" color="green_bg">
 <b>已完成：</b> 首页扩展版原型已导入 WordPress 私有预览站；现有页面可在 WordPress 中继续调整。
