@@ -37,7 +37,9 @@ Build a credible B2B custom-packaging sourcing and coordination business for DTC
 
 ## Open decision
 
-- Final website route: static HTML/site deployed from GitHub to Hostinger, or WordPress/WooCommerce/CMS on Hostinger. Do not rewrite the implementation runbook until this is confirmed.
+- Current website route (confirmed 2026-12-23): the HTML pages are design/prototype references, not the final production site. Grok Bot used the HTML prototypes to recreate the site in WordPress with Elementor and Astra. A Local WordPress package was uploaded to the server via FTP. The server installation/site is not fully working yet, and the pages are not all complete.
+- Future direction remains undecided. The user has concerns about the friction of creating and maintaining new pages in the current setup. Do not assume a switch to static HTML, WooCommerce, another builder or CMS. Do not rewrite the implementation runbook or recommend a platform change until the user decides.
+- Keep the prototype, recreated WordPress implementation and server deployment as three distinct states; do not describe the HTML prototype as the deployed website.
 
 ## Source of truth
 
