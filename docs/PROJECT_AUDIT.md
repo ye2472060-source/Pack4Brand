@@ -3,7 +3,7 @@
 Audit started: 2026-12-23  
 Last updated: 2026-12-23  
 Scope: repository structure, Notion migration, business/SEO/design/website documentation, research assets.  
-Status: in progress.
+Status: core audit complete; live deployment and external media verification remain open.
 
 ## 1. Confirmed project baseline
 
