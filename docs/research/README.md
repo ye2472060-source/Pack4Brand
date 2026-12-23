@@ -39,6 +39,6 @@ The research tables have been migrated as 14 CSV files. The original workbooks/f
 ## Migration status
 
 - The 14 CSV files listed above are present in `docs/research/` on the repository's default branch.
-- The user reports removing the original research files from Notion and retaining a local backup. The Notion research page currently still displays 14 CSV attachments with filenames matching the GitHub copies; no Notion attachments have been deleted in this migration step.
+- The user confirms that all 14 duplicate CSV attachments have been removed from Notion. The local original-file backup is retained.
 - The original Excel workbooks are not duplicated in this repository. The CSV working copies are the repository versions.
 - Four narrative research documents are now present: `Market_Research.md`, `Customer_Research.md`, `SEO_Content_Strategy.md`, and `Executive_Summary.md`. The separate `DESIGN_-figma.md` design-specification file was intentionally not transferred because it is not needed; the canonical design standard is `docs/design-context.md`.
