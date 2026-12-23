@@ -22,8 +22,8 @@ Status: in progress.
 | `docs/design-context.md` | Useful current visual baseline; references an ambiguous `DESIGN.md` / Figma source. | Keep; verify and normalize the canonical design-source link. |
 | `docs/seo-growth-brief.md` | Active 2026-12-22 baseline; explicitly says category/SERP validation is not complete. | Keep as current SEO decision brief. |
 | `docs/technical-foundations.md` | Useful learning/reference material, but VPS/LEMP/WordPress sections should not be mistaken for the live architecture. | Keep as reference; reconcile after website-platform decision. |
-| `docs/website-build-and-deployment.md` | Duplicate export of the same Notion website page as `docs/operations/website-design-and-wordpress.md`; retains obsolete 2026-12-14 WordPress.com staging and VPS/LEMP assumptions. | Preserve as historical duplicate for now; do not use as the current runbook. |
-| `docs/operations/website-design-and-wordpress.md` | Canonical Notion export for website design/build history, but its 2026-12-14 staging and deployment status is obsolete. | Keep as source history; add the confirmed current implementation state and clearly label the old status as historical. |
+| `docs/website-build-and-deployment.md` | Duplicate export of the same Notion website page as `docs/operations/website-design-and-wordpress.md`; retains obsolete 2026-12-14 WordPress.com staging and VPS/LEMP assumptions. | Marked as historical duplicate; use `PROJECT_STATUS.md` for current state. |
+| `docs/operations/website-design-and-wordpress.md` | Canonical Notion export for website design/build history, but its 2026-12-14 staging and deployment status is obsolete. | Current implementation correction added; older instructions are clearly historical. |
 | `docs/operations/market-research-and-strategy.md` | Useful research summary, but several claims reflect the 2026-12-05 narrower three-category hypothesis. | Keep as dated research, not current product-scope authority. |
 | `docs/operations/90-day-growth-plan.md` | Uses a 30-organic-users/day target and a WordPress/VPS sequence that may no longer match execution. | Retain as historical plan; do not treat as active schedule without a fresh decision. |
 | `docs/operations/ai-operations-roadmap.md` | Useful target operating model and role map; it explicitly describes a planned system, not deployed agents. | Keep as a target blueprint; canonical Meta role name is Milo (Milo and Muse are the same role). |
@@ -53,8 +53,8 @@ The research dates to approximately 2026-12-05. It contains hypotheses and proxy
 ## 4. Structural gaps
 
 1. No single document yet fully separates current decisions, research hypotheses, implementation status and historical records.
-2. The current website implementation route is not yet reflected consistently across website, technical and 90-day documents.
-3. Research migration is complete: four narrative Markdown reports and 14 CSV data files are present.
+2. Historical website instructions are now labeled; the final page-building/hosting route remains undecided by the user.
+3. Research migration is complete: four narrative Markdown reports and 14 CSV data files are present. The separate design-specification Markdown file was intentionally omitted.
 4. Product taxonomy and SEO page mapping need a validation gate: supplier capability → sample/specification → landed cost/quote → page eligibility → keyword/SERP validation.
 5. Media references need a verified asset inventory; Notion file-block links are not equivalent to files stored in GitHub.
 
@@ -78,4 +78,4 @@ The research dates to approximately 2026-12-05. It contains hypotheses and proxy
 2. Complete the repository media/visual asset inventory and copy required assets.
 3. Reconcile current project status against the live site, hosting and latest user decisions.
 4. Repair internal links and navigation where needed.
-5. Review Notion source pages against repository copies. Keep the compact Notion project dashboard; do not trash other source pages without explicit approval.
+5. Finish Notion navigation cleanup by leaving the Pack4Brand page as the compact dashboard and marking migrated source pages as references; pages cannot be trashed without explicit user instruction.
