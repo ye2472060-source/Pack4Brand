@@ -4,6 +4,10 @@
 > Source page ID: 430fe7f9-df24-8195-8d2a-d8597f0845be
 > Note: Original Notion block markup and notion-file-block references are preserved where present. Open the source link for media that GitHub cannot render.
 
+<callout icon="⚠️" color="gray_bg">
+<b>状态说明（2026-12-23 审计）：</b> 本文是目标运营模型与岗位设计，不代表这些 Agent、API、自动化链路或协作系统已经部署。当前只可将明确实际运行并有证据的岗位标为已启用；其余均为规划/待验证。文中 Meta 执行角色写作「Muse」，社媒日记使用「Milo」，两者关系待 Avery 确认，不在此擅自统一。
+</callout>
+
 <callout icon="🎯" color="blue_bg">
 <b>目标：</b> 将 Pack4Brand 的重复性数字运营工作拆成可独立验收的 AI 岗位，再逐步连接成一套可持续运行的运营系统。
 
