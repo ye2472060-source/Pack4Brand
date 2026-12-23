@@ -1,14 +1,14 @@
 # Pack4Brand Documentation
 
-Project documentation index. Read `PROJECT_STATUS.md` first for current execution status; use `PROJECT_AUDIT.md` for the ongoing migration and quality review.
+Project documentation index. Read `PROJECT_STATUS.md` first for current execution status; use `PROJECT_AUDIT.md` for audit findings and the few remaining external checks.
 
 ## Start here
 
 - [Project README](../README.md) — project scope and single source of truth
 - [AI instructions](../AGENTS.md) — accuracy, editing and deployment safety rules
 - [Project status](PROJECT_STATUS.md) — current phase, decisions, blockers and next actions
-- [Project audit](PROJECT_AUDIT.md) — file-by-file review, migration gaps and cleanup queue
-- [Migration status](MIGRATION_STATUS.md) — reviewed Notion sources, repository destinations and outstanding transfers
+- [Project audit](PROJECT_AUDIT.md) — file-by-file review, resolved issues and remaining external checks
+- [Migration status](MIGRATION_STATUS.md) — reviewed Notion sources, repository destinations and migration completion record
 
 ## Current working standards
 
@@ -20,13 +20,13 @@ Project documentation index. Read `PROJECT_STATUS.md` first for current executio
 
 ## Research and assets
 
-- [Research deliverables](research/README.md) — 14 migrated CSV tables; five narrative Markdown source files remain to be checked against the local backup
+- [Research deliverables](research/README.md) — 14 migrated CSV tables and four narrative Markdown reports; the unnecessary design-spec export was intentionally omitted
 - [Media index](MEDIA_INDEX.md) — source references, asset handling and verification status
 
 ## Operations and history
 
 - [Operations index](operations/README.md) — strategy, social operations, AI workflow and dated records
-- [History](history/README.md) — superseded plans and historical snapshots (to be populated during the audit)
+- [History](history/README.md) — index for superseded plans and historical snapshots
 
 ## Organization rules
 
