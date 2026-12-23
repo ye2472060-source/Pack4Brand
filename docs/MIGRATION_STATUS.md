@@ -1,7 +1,7 @@
 # Pack4Brand Migration Status
 
 Last reviewed: 2026-12-23  
-Status: research migration complete; broader project cleanup and media review remain in progress.
+Status: research and primary documentation migration complete; only external media and live-site verification remain.
 
 ## Workspace rule
 
