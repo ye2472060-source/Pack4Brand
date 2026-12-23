@@ -159,11 +159,11 @@ Current authorization: prepare and conduct research / planning. Do not make supp
 
 ## 8. Source-of-truth and related files
 
-- Current project status and next actions: Notion Pack4Brand project homepage.
+- Current project status and next actions: [PROJECT_STATUS.md](PROJECT_STATUS.md).
 - Design and brand constraints: [design-context.md](design-context.md).
 - Website build / deployment notes: [website-build-and-deployment.md](website-build-and-deployment.md).
 - Technical foundations: [technical-foundations.md](technical-foundations.md).
-- SEO methodology: [../../03-marketing/seo-methodology.md](../../03-marketing/seo-methodology.md).
+- Research data and deliverables: [research/README.md](research/README.md).
 
 ## 9. Open questions
 
