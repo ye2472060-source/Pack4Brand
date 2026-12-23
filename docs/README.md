@@ -8,13 +8,15 @@ Project documentation index. Read `PROJECT_STATUS.md` first for current executio
 - [AI instructions](../AGENTS.md) — accuracy, editing and deployment safety rules
 - [Project status](PROJECT_STATUS.md) — current phase, decisions, blockers and next actions
 - [Project audit](PROJECT_AUDIT.md) — file-by-file review, migration gaps and cleanup queue
+- [Migration status](MIGRATION_STATUS.md) — reviewed Notion sources, repository destinations and outstanding transfers
 
 ## Current working standards
 
 - [Design context](design-context.md) — current visual identity and factual-copy constraints
 - [SEO growth brief](seo-growth-brief.md) — current SEO direction and validation gates
 - [Technical foundations](technical-foundations.md) — technical learning/reference notes; check the project status before treating examples as the live stack
-- [Website build and deployment](website-build-and-deployment.md) — implementation workflow; currently under review pending confirmation of the final hosting/CMS route
+- [Website implementation history](operations/website-design-and-wordpress.md) — prototype and WordPress implementation record; see Project Status for the current state
+- [Historical website workflow duplicate](website-build-and-deployment.md) — retained for traceability; not a current deployment runbook
 
 ## Research and assets
 
