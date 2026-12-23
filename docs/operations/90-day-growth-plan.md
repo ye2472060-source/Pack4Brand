@@ -4,6 +4,10 @@
 > Source page ID: 432fe7f9-df24-819b-b29e-c88c3931d5d8
 > Note: Original Notion block markup and notion-file-block references are preserved where present. Open the source link for media that GitHub cannot render.
 
+<callout icon="⚠️" color="gray_bg">
+<b>历史计划说明（2026-12-23 审计）：</b> 本文是 2026-12-11 起草的 90 天冲刺计划，不是当前执行日程。其 VPS/LEMP 路线与后续实际采用的 Local WP + WordPress + Elementor + Astra 实施过程不一致；日均 30 个自然搜索用户是当时的挑战目标，是否继续采用尚未重新确认。保留本文用于追溯，不据此安排当前任务。
+</callout>
+
 <callout icon="🎯" color="green_bg">
 <b>项目目标：</b>以 Pack4Brand 作为真实商业网站，完成从 0 到 1 的 WordPress 建站、VPS 部署、正式上线和 SEO 增长实践。以 2026-12-11 为启动日，进行 90 天冲刺，目标在 2027-03-10 前达到日均 30 个自然搜索用户。
 </callout>
