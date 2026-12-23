@@ -1,8 +1,9 @@
 # Pack4Brand Project Audit
 
 Audit started: 2026-12-23  
-Scope: repository structure, Notion migration, business/SEO/design/website documentation, research attachments.  
-Status: in progress. This file records the review; it is not a substitute for the project dashboard.
+Last updated: 2026-12-23  
+Scope: repository structure, Notion migration, business/SEO/design/website documentation, research assets.  
+Status: in progress.
 
 ## 1. Confirmed project baseline
 
@@ -25,42 +26,44 @@ Status: in progress. This file records the review; it is not a substitute for th
 | `docs/operations/website-design-and-wordpress.md` | Canonical Notion export for website design/build history, but its 2026-12-14 staging and deployment status is obsolete. | Keep as source history; add the confirmed current implementation state and clearly label the old status as historical. |
 | `docs/operations/market-research-and-strategy.md` | Useful research summary, but several claims reflect the 2026-12-05 narrower three-category hypothesis. | Keep as dated research, not current product-scope authority. |
 | `docs/operations/90-day-growth-plan.md` | Uses a 30-organic-users/day target and a WordPress/VPS sequence that may no longer match execution. | Retain as historical plan; do not treat as active schedule without a fresh decision. |
-| `docs/operations/ai-operations-roadmap.md` | Useful target operating model and role map; it explicitly describes a planned system, not deployed agents. The Meta role is called “Muse” here but “Milo” in the social journal. | Keep as a target blueprint; preserve the Milo/Muse naming discrepancy as unresolved until the user confirms whether they are distinct roles. |
-| `docs/operations/social-media-library.md` | A 2026-12-14 strategy/content snapshot; its own 2026-12-22 notice says schedules and account status are stale. | Keep as strategy/reference material; do not use old schedules as current tasks. |
-| `docs/operations/social-media-journal.md` | Useful chronological execution record. Latest visible operational entry is 2026-12-15 although the Notion page was edited on 2026-12-21; current channel state is not established by this log. Contains sequential corrections that supersede earlier conclusions. | Keep append-only; treat the latest dated correction as controlling within the historical log, and verify live accounts before resuming execution. |
+| `docs/operations/ai-operations-roadmap.md` | Useful target operating model and role map; it explicitly describes a planned system, not deployed agents. | Keep as a target blueprint; canonical Meta role name is Milo (Milo and Muse are the same role). |
+| `docs/operations/social-media-library.md` | A 2026-12-14 strategy/content snapshot; schedules in that snapshot are historical. | Keep as strategy/reference material; do not use old schedules as current tasks. |
+| `docs/operations/social-media-journal.md` | Useful chronological execution record. | Keep append-only; current account state is active and Milo autonomously schedules approximately three posts weekly. |
 | `docs/operations/business-model-and-ai-team.md`, `custom-labels-and-linkedin-plan.md`, `social-strategy-review.md` | Short decision/change records whose conclusions are partly duplicated in larger canonical documents. | Preserve as decision history; merge any unique facts into canonical docs before considering archive. |
 | `docs/operations/project-phase-progress.md` | Migrated source appears to be a blank AI-change-log record, not a useful project status document. | Candidate for removal after confirming no unique content. |
 | `docs/operations/ai-collaboration-memory.md`, `sync-project-homepage-progress.md`, `website-workflow-and-tools.md`, `project-origin-brief.md`, `project-update-2026-12-15.md`, `homepage-build-context.md` | Primarily dated change logs, setup snapshots or superseded context; several facts are duplicated elsewhere. | Preserve for now; review as a batch for archive/removal after unique information is reconciled. |
 | `docs/operations/history-archive.md` | Appropriate archive index but currently very short. | Keep and expand only when material is actually archived. |
 | `docs/MEDIA_INDEX.md` | Useful source index; still points to Notion for original images and embeds. | Keep; complete asset inventory and repository copies. |
 
-## 3. Research assets not yet fully migrated
+## 3. Research assets
 
-The Notion market-research page contains four original spreadsheet attachments and five Markdown research deliverables:
+The repository's `docs/research/` directory was checked on 2026-12-23. It contains 14 CSV files, grouped as follows:
 
-- `Competitor_Analysis.xlsx`
-- `Keyword_Research.xlsx`
-- `Keyword_Clusters.xlsx`
-- `Source_Register.xlsx`
+- Competitor analysis: database, key comparison and notes.
+- Keyword research: keyword database, SERP observations, existing numeric values and notes.
+- Keyword clusters: topic clusters, page plan, execution priority and notes.
+- Source register: source records, citation index and notes.
+
+The CSV files are the working, machine-readable repository copies. The user has removed the original research files from Notion and retains a local backup. Original Excel workbooks are not duplicated in GitHub.
+
+Five Markdown deliverables previously identified are not currently present in `docs/research/`:
 - `Market_Research.md`
 - `Customer_Research.md`
 - `SEO_Content_Strategy.md`
 - `Executive_Summary.md`
 - `DESIGN_-figma.md`
 
-The spreadsheet contents were inspected. They contain substantive research: 16 competitors, 86 keyword candidates, 10 topic clusters, 15 proposed pages and 45 registered sources. These are not disposable duplicates. Their claims are dated 2026-12-05 and must remain labeled as research evidence/hypotheses, not current verified supplier capability or final site taxonomy.
+These should be transferred from the local backup only if they remain part of the intended project record. Do not recreate their contents from memory or treat CSV data as a substitute for narrative research.
 
-Status: source content inspected; binary/text asset transfer into this repository and link verification remain pending. Do not delete the Notion source attachments.
+The research dates to approximately 2026-12-05. It contains hypotheses and proxy observations, not verified supplier capability, final site taxonomy or live facts.
 
 ## 4. Structural gaps
 
-1. No single document clearly separates current decisions, research hypotheses, implementation status and historical records.
+1. No single document yet fully separates current decisions, research hypotheses, implementation status and historical records.
 2. The current website implementation route is not yet reflected consistently across website, technical and 90-day documents.
-3. The market research deliverables are referenced but not all stored in the project repository.
-7. The website history had been misrepresented as a static-HTML deployment direction. Correct state: HTML is the prototype; Grok Bot recreated it in WordPress using Elementor and Astra; a Local WordPress package was uploaded to the server by FTP; deployment is not yet working fully and pages remain incomplete. The longer-term platform/build workflow decision is open because page creation and maintenance feel cumbersome.
-8. Product taxonomy and SEO page mapping need a validation gate: supplier capability → sample/specification → landed cost/quote → page eligibility → keyword/SERP validation.
-9. Social/AI operation documents need a distinction between role design, planned workflows and workflows actually running; the Milo/Muse role name needs user confirmation.
-10. Media references need a verified asset inventory; Notion file-block links are not equivalent to files stored in GitHub.
+3. The five narrative Markdown research deliverables are not present in the repository; the 14 CSV research tables are present.
+4. Product taxonomy and SEO page mapping need a validation gate: supplier capability → sample/specification → landed cost/quote → page eligibility → keyword/SERP validation.
+5. Media references need a verified asset inventory; Notion file-block links are not equivalent to files stored in GitHub.
 
 ## 5. Proposed document logic
 
@@ -78,9 +81,8 @@ Status: source content inspected; binary/text asset transfer into this repositor
 
 ## 6. Next actions
 
-1. Keep the confirmed WordPress + Elementor + Astra implementation state current; do not decide the longer-term platform route on the user's behalf.
-2. Migrate the nine research deliverables and verify each file opens from GitHub.
+1. Confirm whether the five Markdown research deliverables remain required and, if so, transfer them from the local backup.
+2. Complete the repository media/visual asset inventory and copy required assets.
 3. Reconcile current project status against the live site, hosting and latest user decisions.
-4. Update canonical docs, add a concise project status file and repair internal links.
-5. Move superseded plans/change snapshots into history only after preserving unique information.
-6. Review Notion source pages and attachments against repository copies. Keep the compact Notion project page; do not trash source pages without explicit final approval.
+4. Repair internal links and navigation where needed.
+5. Review Notion source pages against repository copies. Keep the compact Notion project dashboard; do not trash other source pages without explicit approval.
