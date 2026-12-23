@@ -72,10 +72,10 @@ The research dates to approximately 2026-12-05. It contains hypotheses and proxy
 - `docs/history/`: superseded plans and migration/change snapshots.
 - `docs/MEDIA_INDEX.md`: asset source, ownership/permission, status and destination.
 
-## 6. Next actions
+## 6. Remaining external checks
 
-1. Review internal links and cross-document consistency in the four migrated research reports.
-2. Complete the repository media/visual asset inventory and copy required assets.
-3. Reconcile current project status against the live site, hosting and latest user decisions.
-4. Repair internal links and navigation where needed.
-5. Finish Notion navigation cleanup by leaving the Pack4Brand page as the compact dashboard and marking migrated source pages as references; pages cannot be trashed without explicit user instruction.
+1. Verify the unfinished WordPress deployment and page completion in the hosting/WordPress environment; repository access cannot inspect the server.
+2. Decide whether the two early visual-reference images in the Notion Media Library are still needed in GitHub. They remain in Notion; canonical design rules are in `docs/design-context.md`.
+3. The separate Figma design source remains in Figma; the standalone `DESIGN_-figma.md` export was intentionally omitted. The current usable design rules are preserved in `docs/design-context.md`.
+
+The research and primary document migration is complete. Notion is now a compact project dashboard plus retained source/history references. Source pages were marked as migrated/historical rather than trashed; the available Notion delete action requires explicit per-page deletion instructions.
