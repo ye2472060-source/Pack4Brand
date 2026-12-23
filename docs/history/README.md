@@ -1,5 +1,10 @@
 # Pack4Brand History
 
-This folder stores superseded plans, dated snapshots and migration/change records that remain useful for traceability but should not guide current execution.
+This folder is the destination for records that are superseded but worth retaining for traceability.
 
-Archive only after checking that unique decisions, evidence and source links have been retained in current documents. Do not delete source Notion pages or attachments as part of an automatic cleanup.
+## Rules
+- Move or archive a document only after unique decisions, evidence and source links have been preserved in a current canonical document.
+- Mark the source date and why it was superseded.
+- Do not use historical schedules, website routes or targets as current instructions.
+- Do not delete source Notion pages or attachments automatically.
+- Current status and execution priorities always come from [Project Status](../PROJECT_STATUS.md).
