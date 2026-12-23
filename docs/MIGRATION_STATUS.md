@@ -40,9 +40,9 @@ The repository directory `docs/research/` was checked on 2026-12-23. All 14 CSV 
 
 See `docs/research/README.md` for the exact filenames and their roles.
 
-The user reports removing the original research files from Notion and retaining a local backup. However, the Notion research page currently still displays 14 CSV attachments whose filenames correspond to the 14 verified GitHub CSV files. These appear to be duplicate CSV copies; no Notion attachments have been deleted in this migration step. The original Excel workbooks are not duplicated in GitHub; the CSV files are the repository's working data copies.
+The user confirms that all 14 duplicate CSV attachments have been removed from Notion, and the four narrative Markdown reports are now present in GitHub. The local original-file backup is retained. Original Excel workbooks are not duplicated in GitHub; CSV is the working data format in this repository.
 
-Five Markdown deliverables previously identified in the research audit are not present in `docs/research/` and remain unverified for repository migration:
+The following four Markdown deliverables are present in `docs/research/`:
 - `Market_Research.md`
 - `Customer_Research.md`
 - `SEO_Content_Strategy.md`
@@ -54,7 +54,7 @@ Research-document migration is complete. The four Markdown reports and 14 CSV fi
 
 ## Open checks
 
-1. Verify whether the five Markdown research deliverables are still intended to be part of the repository; if so, migrate them from the local backup.
+1. Review internal links and cross-document consistency in the four migrated research reports.
 2. Complete repository media/visual asset inventory and copies where needed; Notion file-block references are not repository assets.
 3. Verify the Local WP server upload/install and page completion only when the user provides or authorizes access to the relevant environment.
 4. After the audit is complete, prepare a Notion dashboard consolidation proposal. Do not delete or archive other source pages without explicit approval.
