@@ -2,17 +2,31 @@
 
 Research evidence and source data, dated 2026-12-05 unless otherwise stated.
 
-## Deliverables
+## Repository files
 
-- `Market_Research.md` — market scope, regions, segments, supply-chain feasibility and compliance caveats.
-- `Customer_Research.md` — customer profiles, buyer pain points and purchasing journey.
-- `Competitor_Analysis.xlsx` — 16 competitor records and comparison.
-- `Keyword_Research.xlsx` — 86 candidate keywords, SERP observations and limited available metrics.
-- `Keyword_Clusters.xlsx` — 10 topic clusters and 15 proposed pages.
-- `SEO_Content_Strategy.md` — site architecture, page standards, CTA and SEO execution guidance.
-- `Source_Register.xlsx` — 45 sources, provenance and limitations.
-- `Executive_Summary.md` — synthesized commercial judgement and validation hypotheses.
-- `DESIGN_-figma.md` — research/design companion source exported from Notion.
+The research tables have been migrated as 14 CSV files. The original workbooks/files are retained in the user's local backup; the repository uses CSV as the working, machine-readable dataset.
+
+### Competitor analysis
+- `Competitor_Analysis_竞品数据库.csv` — competitor records.
+- `Competitor_Analysis_重点对比.csv` — selected competitor comparison.
+- `Competitor_Analysis_说明.csv` — dataset notes.
+
+### Keyword research
+- `Keyword_Research_关键词数据库.csv` — keyword candidates and available metrics.
+- `Keyword_Research_SERP观察.csv` — SERP observations.
+- `Keyword_Research_已有数值.csv` — subset with available numeric values.
+- `Keyword_Research_说明.csv` — dataset notes.
+
+### Keyword clusters and page planning
+- `Keyword_Clusters_主题集群.csv` — topic clusters.
+- `Keyword_Clusters_页面规划.csv` — proposed page mapping.
+- `Keyword_Clusters_执行优先级.csv` — execution priority.
+- `Keyword_Clusters_说明.csv` — dataset notes.
+
+### Source register
+- `Source_Register_来源登记.csv` — source records.
+- `Source_Register_引用索引.csv` — citation/reference index.
+- `Source_Register_说明.csv` — dataset notes.
 
 ## Interpretation rules
 
@@ -24,4 +38,7 @@ Research evidence and source data, dated 2026-12-05 unless otherwise stated.
 
 ## Migration status
 
-The original attachments were reviewed in Notion. The five Markdown research documents will be migrated into this repository from their Notion source. The four Excel workbooks are binary files and cannot be written through the current text-only GitHub file action; upload those four originals through GitHub's web interface into this same `docs/research/` folder. Keep the original Notion attachments until all nine repository copies are present and verified.
+- The 14 CSV files listed above are present in `docs/research/` on the repository's default branch.
+- The original research files have been removed from Notion by the user; a local backup is retained.
+- The original Excel workbooks are not duplicated in this repository. The CSV working copies are the repository versions.
+- Five previously identified Markdown research documents are not yet present here: `Market_Research.md`, `Customer_Research.md`, `SEO_Content_Strategy.md`, `Executive_Summary.md`, and `DESIGN_-figma.md`. Add them only if they remain part of the intended project record; the local backup is the source for any further transfer.
