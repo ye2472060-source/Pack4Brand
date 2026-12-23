@@ -1,23 +1,34 @@
 # Pack4Brand Documentation
 
-This folder is the documentation entry point for the project repository.
+Project documentation index. Read `PROJECT_STATUS.md` first for current execution status; use `PROJECT_AUDIT.md` for the ongoing migration and quality review.
 
 ## Start here
 
-- [Project README](../README.md) — repository scope and working rules
-- [Project-specific AI instructions](../AGENTS.md) — how AI agents should work in this repository
-- [Design context](design-context.md) — brand identity, visual system, page structure and factual-copy constraints
-- [SEO growth brief](seo-growth-brief.md) — current SEO direction and research requirements
-- [Technical foundations](technical-foundations.md) — technical concepts and architecture
-- [Website build and deployment](website-build-and-deployment.md) — implementation and deployment workflow
-- [Media index](MEDIA_INDEX.md) — source references and asset handling
-- [Operations and project history](operations/README.md) — migrated project decisions, plans, social operations and records
+- [Project README](../README.md) — project scope and single source of truth
+- [AI instructions](../AGENTS.md) — accuracy, editing and deployment safety rules
+- [Project status](PROJECT_STATUS.md) — current phase, decisions, blockers and next actions
+- [Project audit](PROJECT_AUDIT.md) — file-by-file review, migration gaps and cleanup queue
 
-## Organization rule
+## Current working standards
 
-Keep the top level simple:
-1. Website code and assets
-2. Core project documentation
-3. Operations and history
+- [Design context](design-context.md) — current visual identity and factual-copy constraints
+- [SEO growth brief](seo-growth-brief.md) — current SEO direction and validation gates
+- [Technical foundations](technical-foundations.md) — technical learning/reference notes; check the project status before treating examples as the live stack
+- [Website build and deployment](website-build-and-deployment.md) — implementation workflow; currently under review pending confirmation of the final hosting/CMS route
 
-Do not create more categories until the material volume makes them necessary.
+## Research and assets
+
+- [Research deliverables](research/README.md) — dated market, customer, competitor and keyword research (migration in progress)
+- [Media index](MEDIA_INDEX.md) — source references, asset handling and verification status
+
+## Operations and history
+
+- [Operations index](operations/README.md) — strategy, social operations, AI workflow and dated records
+- [History](history/README.md) — superseded plans and historical snapshots (to be populated during the audit)
+
+## Organization rules
+
+- Keep Pack4Brand-specific materials in this repository.
+- Keep Notion as a compact project dashboard, not a parallel full project workspace.
+- Separate confirmed decisions, hypotheses, pending verification and historical snapshots.
+- Never delete an original Notion attachment or source page until its repository copy and links have been verified and the user has approved the cleanup.
