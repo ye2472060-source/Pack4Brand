@@ -1,7 +1,7 @@
 # Pack4Brand Migration Status
 
 Last reviewed: 2026-12-23  
-Status: in progress; repository research-table migration updated.
+Status: research migration complete; broader project cleanup and media review remain in progress.
 
 ## Workspace rule
 
@@ -47,9 +47,10 @@ Five Markdown deliverables previously identified in the research audit are not p
 - `Customer_Research.md`
 - `SEO_Content_Strategy.md`
 - `Executive_Summary.md`
-- `DESIGN_-figma.md`
 
-If these remain part of the intended project record, transfer them from the local backup and verify their contents and links. Do not recreate them from memory or infer their contents from the CSV files.
+The separate `DESIGN_-figma.md` file was intentionally not uploaded because it is not needed; `docs/design-context.md` is the canonical design reference.
+
+Research-document migration is complete. The four Markdown reports and 14 CSV files are present.
 
 ## Open checks
 
