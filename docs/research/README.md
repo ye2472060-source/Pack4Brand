@@ -24,4 +24,4 @@ Research evidence and source data, dated 2026-12-05 unless otherwise stated.
 
 ## Migration status
 
-The original attachments were reviewed in Notion and their content inspected. Repository copies and final GitHub links are still pending. Keep the original Notion attachments until each repository copy is uploaded and verified.
+The original attachments were reviewed in Notion. The five Markdown research documents will be migrated into this repository from their Notion source. The four Excel workbooks are binary files and cannot be written through the current text-only GitHub file action; upload those four originals through GitHub's web interface into this same `docs/research/` folder. Keep the original Notion attachments until all nine repository copies are present and verified.
