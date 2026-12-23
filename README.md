@@ -13,9 +13,13 @@ This repository is the single source of truth for Pack4Brand's website code and 
 - Marketing experiments, decisions, progress and operating notes
 - Deployment, maintenance and technical documentation
 
+## Current website status
+
+HTML pages in this repository are design prototypes. Grok Bot recreated the site in WordPress using Elementor and Astra; a Local WP package was uploaded to the server via FTP, but the server setup is not fully working and the pages are incomplete. The long-term page-building/platform route remains undecided. Do not treat the HTML prototype or the separate public placeholder as the finished production site. See [`docs/PROJECT_STATUS.md`](docs/PROJECT_STATUS.md).
+
 ## Structure
 
-- `index.html` — current deployed homepage
+- `index.html` — HTML entry artifact for the prototype/placeholder; not the final production website
 - `docs/` — project-specific briefs, design context, SEO and technical documentation
 - `assets/` — project assets when added
 
