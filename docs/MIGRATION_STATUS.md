@@ -17,9 +17,9 @@ Pack4Brand's complete project workspace belongs in this repository. Notion shoul
 ## Notion pages reviewed in this audit
 | Notion source | Repository destination | Review result |
 |---|---|---|
-| AI 运营团队与角色组装路线图 | `docs/operations/ai-operations-roadmap.md` | Migrated; keep as target blueprint, not proof of deployed agents. Milo/Muse naming discrepancy remains unresolved. |
+| AI 运营团队与角色组装路线图 | `docs/operations/ai-operations-roadmap.md` | Migrated; keep as target blueprint, not proof of deployed agents. Milo and Muse are the same Meta role; canonical name is Milo. |
 | 社媒运营资料库（2026-12-14） | `docs/operations/social-media-library.md` | Migrated; dated strategy/content snapshot. Old account schedules are stale. |
-| 社媒运营日记 | `docs/operations/social-media-journal.md` | Migrated; visible operational entries end 2026-12-15. Current account state needs live verification. |
+| 社媒运营日记 | `docs/operations/social-media-journal.md` | Migrated; Avery confirmed on 2026-12-23 that the accounts remain active and Milo autonomously schedules approximately three posts per week. |
 | 社媒策略审阅与主页进度规则更新 | `docs/operations/social-strategy-review.md` | Migrated; concise change-log record. |
 | 业务模式与 AI 团队分工修订 | `docs/operations/business-model-and-ai-team.md` | Migrated; concise decision-history record. |
 | WordPress 首页构建与设计上下文（2026-12-07） | Notion change-log record; page body is blank | No additional body content to migrate; retain as audit/history reference. |
@@ -41,8 +41,7 @@ The following original Notion research assets were inspected but have not yet be
 Their source page and attachments must remain intact until each copy is present in GitHub and opens correctly. See `docs/research/README.md`.
 
 ## Open checks
-1. Verify current IG/FB profile, published posts, scheduled posts and account status before treating the social journal as active.
-2. Confirm whether Milo and Muse refer to one role or separate roles.
+1. Current account activity and approximate cadence are confirmed; exact posting dates remain autonomously managed by Milo.
 3. Verify the Local WP server upload/install and page completion only when the user provides or authorizes access to the relevant environment.
 4. Complete repository copies and link verification for all nine research deliverables.
 5. After the audit is complete, prepare a Notion dashboard consolidation proposal. Do not delete or archive source pages without explicit approval.
