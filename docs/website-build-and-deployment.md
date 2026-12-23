@@ -2,6 +2,8 @@
 
 # Pack4Brand｜网站设计与 WordPress 实施
 
+> **历史重复文件。** 本文件与 `docs/operations/website-design-and-wordpress.md` 来源相同。保留用于追溯，不作为当前运行手册。当前事实以 [PROJECT_STATUS.md](PROJECT_STATUS.md) 为准。
+
 > **Historical duplicate notice (2026-12-23):** This file duplicates the Notion export in `docs/operations/website-design-and-wordpress.md`. Its 2026-12-14 WordPress.com staging and VPS/LEMP details are stale. Current confirmed implementation: HTML pages are prototypes; Grok Bot recreated the site with WordPress + Elementor + Astra; a Local WP package was uploaded to the server by FTP; server setup is not fully working and pages are incomplete. Long-term platform/build route remains undecided. Keep this duplicate for source traceability; do not use it as the current deployment runbook.
 
 > Imported from Notion. This snapshot preserves Notion-flavored Markdown and embedded media references. For media, open the source Notion page if a notion-file-block reference cannot be rendered in GitHub.
