@@ -4,6 +4,10 @@
 > Source page ID: 436fe7f9-df24-812e-81a0-c259b0e3d047
 > Note: Original Notion block markup and notion-file-block references are preserved where present. Open the source link for media that GitHub cannot render.
 
+<callout icon="⚠️" color="gray_bg">
+<b>状态说明（2026-12-23 审计）：</b> 当前可见的最新运营条目日期为 2026-12-15；Notion 页面虽于 2026-12-21 编辑，但没有更晚的运营记录可据以确认账号现状。本文记录的是历史执行与决策，不等于当前排期或账号状态。按时间顺序保留更正，后续更正覆盖此前结论；恢复运营前须核对 IG/FB 实际发布、排期和主页状态。角色名称在本页写作 Milo，AI 运营路线图写作 Muse，关系待 Avery 确认。
+</callout>
+
 <callout icon="✅" color="green_bg">
 <b>已完成清单</b>：2026-12-14 建日记并完成接手诊断与 4 周打法（见下）。后续运营记录按阶段追加；时点数据以各篇日期为准。
 </callout>
