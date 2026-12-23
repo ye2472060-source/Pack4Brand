@@ -1,12 +1,14 @@
 # Pack4Brand Migration Status
 
 Last reviewed: 2026-12-23  
-Status: in progress; source Notion pages retained.
+Status: in progress; repository research-table migration updated.
 
 ## Workspace rule
-Pack4Brand's complete project workspace belongs in this repository. Notion should eventually retain a concise project dashboard, but source pages and attachments must remain until their repository copies are complete and verified. Do not delete source material during this migration.
+
+Pack4Brand's complete project workspace belongs in this repository. Notion should retain only a concise project dashboard and any deliberately retained working pages. Do not delete source material until its repository copy is complete and verified. The user has confirmed that the original research files were removed from Notion and a local backup is retained.
 
 ## Website status reconciliation
+
 - HTML pages are design prototypes, not the production website.
 - Grok Bot recreated the website in WordPress using Elementor and Astra.
 - A Local WP package was uploaded to the server via FTP.
@@ -15,33 +17,43 @@ Pack4Brand's complete project workspace belongs in this repository. Notion shoul
 - The old WordPress.com staging and VPS/LEMP descriptions in the 2026-12-14 website notes are historical and must not guide current execution.
 
 ## Notion pages reviewed in this audit
+
 | Notion source | Repository destination | Review result |
 |---|---|---|
 | AI 运营团队与角色组装路线图 | `docs/operations/ai-operations-roadmap.md` | Migrated; keep as target blueprint, not proof of deployed agents. Milo and Muse are the same Meta role; canonical name is Milo. |
 | 社媒运营资料库（2026-12-14） | `docs/operations/social-media-library.md` | Migrated; dated strategy/content snapshot. Old account schedules are stale. |
-| 社媒运营日记 | `docs/operations/social-media-journal.md` | Migrated; Avery confirmed on 2026-12-23 that the accounts remain active and Milo autonomously schedules approximately three posts per week. |
+| 社媒运营日记 | `docs/operations/social-media-journal.md` | Migrated; accounts remain active and Milo autonomously schedules approximately three posts per week. |
 | 社媒策略审阅与主页进度规则更新 | `docs/operations/social-strategy-review.md` | Migrated; concise change-log record. |
 | 业务模式与 AI 团队分工修订 | `docs/operations/business-model-and-ai-team.md` | Migrated; concise decision-history record. |
 | WordPress 首页构建与设计上下文（2026-12-07） | Notion change-log record; page body is blank | No additional body content to migrate; retain as audit/history reference. |
 | 90 天快速上线与自然流量增长计划 | `docs/operations/90-day-growth-plan.md` | Migrated; historical schedule and target, not current plan. |
-| 网站设计与 WordPress 实施 | `docs/operations/website-design-and-wordpress.md` and duplicate `docs/website-build-and-deployment.md` | Both exports exist; first is the source-history record, second is a duplicate snapshot. Both now carry stale-state warnings. |
+| 网站设计与 WordPress 实施 | `docs/operations/website-design-and-wordpress.md` and duplicate `docs/website-build-and-deployment.md` | Both exports exist; first is the source-history record, second is a duplicate snapshot. Both carry stale-state warnings. |
 
-## Research attachments still pending
-The following original Notion research assets were inspected but have not yet been uploaded and link-verified in this repository:
-- `Competitor_Analysis.xlsx`
-- `Keyword_Research.xlsx`
-- `Keyword_Clusters.xlsx`
-- `Source_Register.xlsx`
+## Research table migration
+
+The repository directory `docs/research/` was checked on 2026-12-23. All 14 CSV files are present:
+
+- Competitor analysis: 3 files
+- Keyword research: 4 files
+- Keyword clusters/page planning: 4 files
+- Source register: 3 files
+
+See `docs/research/README.md` for the exact filenames and their roles.
+
+The original research files have been removed from Notion by the user, with a local backup retained. The original Excel workbooks are not duplicated in GitHub; the 14 CSV files are the repository's working data copies.
+
+Five Markdown deliverables previously identified in the research audit are not present in `docs/research/` and remain unverified for repository migration:
 - `Market_Research.md`
 - `Customer_Research.md`
 - `SEO_Content_Strategy.md`
 - `Executive_Summary.md`
 - `DESIGN_-figma.md`
 
-Their source page and attachments must remain intact until each copy is present in GitHub and opens correctly. See `docs/research/README.md`.
+If these remain part of the intended project record, transfer them from the local backup and verify their contents and links. Do not recreate them from memory or infer their contents from the CSV files.
 
 ## Open checks
-1. Current account activity and approximate cadence are confirmed; exact posting dates remain autonomously managed by Milo.
+
+1. Verify whether the five Markdown research deliverables are still intended to be part of the repository; if so, migrate them from the local backup.
+2. Complete repository media/visual asset inventory and copies where needed; Notion file-block references are not repository assets.
 3. Verify the Local WP server upload/install and page completion only when the user provides or authorizes access to the relevant environment.
-4. Complete repository copies and link verification for all nine research deliverables.
-5. After the audit is complete, prepare a Notion dashboard consolidation proposal. Do not delete or archive source pages without explicit approval.
+4. After the audit is complete, prepare a Notion dashboard consolidation proposal. Do not delete or archive other source pages without explicit approval.
