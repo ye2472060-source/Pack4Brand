@@ -1,0 +1,16 @@
+﻿页面,URL,页面目标,目标客户,主关键词,次级关键词,搜索意图,核心内容模块,CTA,内链方向
+Homepage,/,明确为成长型品牌提供低MOQ定制包装整合服务，并引导选型,DTC创始人、品牌经理,custom packaging,low MOQ custom packaging; custom packaging supplier,Commercial Investigation,选型入口、真实MOQ/交期、工厂与QC证据、案例、报价CTA,Get a custom quote,产品、行业、低MOQ、质量
+Low MOQ landing,/low-moq-custom-packaging/,拦截高意向小批量需求并解释真实门槛,初创、Etsy、季节款品牌,low MOQ custom packaging,custom packaging for small business; small quantity custom printed boxes,Transactional,按产品/SKU/设计的MOQ表、样品费用、阶梯总价、库存计算器,Check my quantity,邮件盒、纸袋、打样、成本
+Mailer category,/custom-mailer-boxes/,赢取DTC核心品类并减少选型错误,DTC、订阅品牌,custom mailer boxes,custom shipping boxes; custom boxes with logo,Transactional,3D/尺寸图、E/B楞、内印、保护、价格阶梯、样品,Price my mailer box,DTC行业、插入件、对比
+Paper bag category,/custom-paper-bags/,覆盖零售/服装/美妆纸袋需求,小零售、服装、美妆,custom paper bags,custom shopping bags; custom kraft bags,Transactional,袋型、提手、克重、印刷、数量阶梯、运输扁平性,Quote my paper bag,服装/美妆行业、工艺
+Poly mailer category,/custom-poly-mailers/,以低体积重和低门槛产品获取首单,服装、小件电商,custom poly mailers,custom plastic bags; recyclable mailers,Transactional,厚度、全新/再生料、封口、回收条件、数量阶梯,Price my mailers,DTC、环保、打样
+Ecommerce industry,/industries/ecommerce-packaging/,提供场景方案而非泛产品列表,Shopify/DTC,custom packaging for ecommerce,DTC packaging solutions,Commercial Investigation,订单量分层、开箱顺序、尺寸/保护、案例、补货计划,Get a packaging roadmap,邮件盒、纸袋、插入件
+Candle/soap vertical,/industries/candle-soap-packaging/,先赢竞争较浅的手作品类,手工蜡烛/香皂品牌,custom candle packaging boxes,custom soap packaging with window,Transactional,承重、窗口、运输测试、小单案例、材料样,Request sample kit,邮件盒、内衬、低MOQ
+Customization process,/customization-process/,降低对流程和隐藏费用的不确定,首次定制买家,custom packaging process,how to measure box dimensions; packaging dieline requirements,Informational,规格→刀模→校样→实物样→QC→交付；每步责任与时限,Start my project,FAQ、质量、报价
+Sampling,/samples/,用分级打样管理色差/尺寸/大货一致性风险,所有采购者,custom packaging samples,digital proof vs physical sample,Transactional,白样/数码样/产前样区别、费用与抵扣、签样流程,Order the right sample,质量、工艺、低MOQ
+Quality & compliance,/quality-and-compliance/,把可信度变成可核验文件,品牌经理/采购,how to vet a packaging manufacturer,packaging quality checklist; FSC CoC,Informational,工厂审核、AQL、ΔE、克重、证书范围、合同,Request QC pack,关于、案例、打样
+Cost guide,/resources/custom-packaging-cost/,捕获预算研究流量并引导报价,创始人/采购,how much does custom packaging cost,custom packaging cost per unit,Informational,成本变量、一次性费用、landed cost、预算模板；不写死价格,Build my budget,低MOQ、报价、对比
+Quote tool,/quote/,收集完整规格并提升有效询盘率,高意向买家,custom packaging quote online,request custom packaging quote,Transactional,产品、内径、材料、数量档、印刷、目的地、文件上传,Get itemized quote,产品页、打样、FAQ
+About,/about/,诚实说明整合/合作工厂模式与责任边界,信任审核者,custom packaging supplier,packaging manufacturing partner,Commercial Investigation,团队、合作工厂、QC、不做的产品、联系方式,Talk to our team,质量、案例
+Blog / resources,/resources/,支持主题集群与RFQ前教育,设计师/采购/创始人,packaging buying guide,MOQ explained; dieline requirements,Informational,教程、对比、工具、案例；一页一个意图,Download templates,所有商业页
+Case studies,/case-studies/,用真实项目证明小单交付与复购,同行业买家,custom packaging case study,small batch packaging example,Commercial Investigation,挑战、规格、MOQ、打样、QC、结果、可复用经验,Discuss a similar project,对应行业与产品
