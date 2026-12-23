@@ -5,7 +5,7 @@
 > Note: Original Notion block markup and notion-file-block references are preserved where present. Open the source link for media that GitHub cannot render.
 
 <callout icon="⚠️" color="gray_bg">
-<b>状态说明（2026-12-23 审计）：</b> 当前可见的最新运营条目日期为 2026-12-15；Notion 页面虽于 2026-12-21 编辑，但没有更晚的运营记录可据以确认账号现状。本文记录的是历史执行与决策，不等于当前排期或账号状态。按时间顺序保留更正，后续更正覆盖此前结论；恢复运营前须核对 IG/FB 实际发布、排期和主页状态。角色名称在本页写作 Milo，AI 运营路线图写作 Muse，关系待 Avery 确认。
+<b>状态说明（2026-12-23 审计）：</b> Avery 于 2026-12-23 确认：IG/FB 账号仍在运营；Milo 自主安排发布排期，频率约每周 3 条，具体日期由 Milo 决定。本文较早条目仍是历史执行记录，不代表当前精确排期。后续更正覆盖此前结论。Milo 与路线图旧称 Muse 为同一角色，统一称 Milo。
 </callout>
 
 <callout icon="✅" color="green_bg">
