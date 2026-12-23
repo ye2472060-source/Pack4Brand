@@ -44,7 +44,7 @@ The repository's `docs/research/` directory was checked on 2026-12-23. It contai
 - Keyword clusters: topic clusters, page plan, execution priority and notes.
 - Source register: source records, citation index and notes.
 
-The CSV files are the working, machine-readable repository copies. The user has removed the original research files from Notion and retains a local backup. Original Excel workbooks are not duplicated in GitHub.
+The CSV files are the working, machine-readable repository copies. The user reports removing the original research files from Notion and retains a local backup. However, the Notion research page still displays 14 CSV attachments matching the GitHub filenames; these appear to be duplicate copies and have not been removed by this migration step. Original Excel workbooks are not duplicated in GitHub.
 
 Five Markdown deliverables previously identified are not currently present in `docs/research/`:
 - `Market_Research.md`
