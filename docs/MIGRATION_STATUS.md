@@ -40,7 +40,7 @@ The repository directory `docs/research/` was checked on 2026-12-23. All 14 CSV 
 
 See `docs/research/README.md` for the exact filenames and their roles.
 
-The original research files have been removed from Notion by the user, with a local backup retained. The original Excel workbooks are not duplicated in GitHub; the 14 CSV files are the repository's working data copies.
+The user reports removing the original research files from Notion and retaining a local backup. However, the Notion research page currently still displays 14 CSV attachments whose filenames correspond to the 14 verified GitHub CSV files. These appear to be duplicate CSV copies; no Notion attachments have been deleted in this migration step. The original Excel workbooks are not duplicated in GitHub; the CSV files are the repository's working data copies.
 
 Five Markdown deliverables previously identified in the research audit are not present in `docs/research/` and remain unverified for repository migration:
 - `Market_Research.md`
