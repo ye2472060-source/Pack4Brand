@@ -1,5 +1,7 @@
 # Pack4Brand｜网站设计与 WordPress 实施
 
+> **当前状态更正（2026-12-23）：** 本页主体是 12 月 14 日及更早的历史设计/实施记录。HTML 页面仅为原型；Grok Bot 已使用 WordPress + Elementor + Astra 重建，Local WP 包通过 FTP 上传服务器但尚未完全跑通，页面未全部完成。后续建页和平台路线未定。当前事实以 [PROJECT_STATUS.md](../PROJECT_STATUS.md) 为准；不要把下方旧 staging/VPS/LEMP 计划当成当前步骤。
+
 > Migrated from Notion: https://app.notion.com/p/430fe7f9df2481758a60dac4c3d6ee37?pvs=204
 > Source page ID: 430fe7f9-df24-8175-8a60-dac4c3d6ee37
 > Note: Original Notion block markup and notion-file-block references are preserved where present. Open the source link for media that GitHub cannot render.
