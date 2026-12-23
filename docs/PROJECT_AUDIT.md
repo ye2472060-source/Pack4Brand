@@ -57,6 +57,7 @@ Status: source content inspected; binary/text asset transfer into this repositor
 1. No single document clearly separates current decisions, research hypotheses, implementation status and historical records.
 2. The current website implementation route is not yet reflected consistently across website, technical and 90-day documents.
 3. The market research deliverables are referenced but not all stored in the project repository.
+7. The website history had been misrepresented as a static-HTML deployment direction. Correct state: HTML is the prototype; Grok Bot recreated it in WordPress using Elementor and Astra; a Local WordPress package was uploaded to the server by FTP; deployment is not yet working fully and pages remain incomplete. The longer-term platform/build workflow decision is open because page creation and maintenance feel cumbersome.
 4. Product taxonomy and SEO page mapping need a validation gate: supplier capability → sample/specification → landed cost/quote → page eligibility → keyword/SERP validation.
 5. Social/AI operation documents need a distinction between role design, planned workflows and workflows actually running.
 6. Media references need a verified asset inventory; Notion file-block links are not equivalent to files stored in GitHub.
