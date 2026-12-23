@@ -1,4 +1,6 @@
-# 旧版 Pack4Brand 项目主页｜待迁移核对与清理
+# 旧版 Pack4Brand 项目主页｜历史快照
+
+> **历史快照（2026-12-23 审计）：** 本文件仅保留旧 Notion 项目主页的内容记录。里面的社媒排期、网站进度、90 天计划、VPS/主机决策、待办和旧 GitHub 链接均已过时或已被后续决策覆盖。当前唯一事实入口为 [PROJECT_STATUS.md](../PROJECT_STATUS.md)，研究数据入口为 [research/README.md](../research/README.md)。不要按本文件安排当前工作。
 
 > Migrated from Notion: https://app.notion.com/p/42dfe7f9df24816ab6ebc65aa5e94630?pvs=204
 > Source page ID: 42dfe7f9-df24-816a-b6eb-c65aa5e94630
