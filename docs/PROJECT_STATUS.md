@@ -22,14 +22,14 @@ Build a credible B2B custom-packaging sourcing and coordination business for DTC
 | Brand/design | Baseline established | See `design-context.md`; verify the canonical Figma source link. |
 | Website | In progress; server deployment not yet working fully | HTML pages are design prototypes, not the production site. Grok Bot recreated the site in WordPress with Elementor and Astra; a Local WP package was uploaded to the server via FTP. The server setup is not fully working and not all pages are complete. A separate public placeholder page exists; do not confuse it with the prototype or the unfinished WordPress site. |
 | SEO | Research baseline established | `seo-growth-brief.md` is current as of 2026-12-22; category and SERP validation are still open. |
-| Market research | CSV tables migrated; narrative research files pending verification | 14 CSV files are present in `docs/research/`. Five previously identified Markdown deliverables are not present there and need to be checked against the local backup before calling the research migration complete. |
+| Market research | Migrated | 14 CSV files and four narrative Markdown reports are present in `docs/research/`. The separate design-specification Markdown file was intentionally omitted; `docs/design-context.md` is the canonical design standard. |
 | Social operations | Active; Milo-managed | Accounts remain active. Milo independently manages the posting schedule, approximately three posts per week; exact dates are set by Milo. |
 | AI operations | Operating model drafted | Milo and Muse are the same Meta operations role; use “Milo” as the canonical name. Distinguish planned workflows from actually running ones. |
 
 ## Current priority sequence
 
 1. Continue troubleshooting the current WordPress + Elementor + Astra server deployment; keep the longer-term page-building/platform decision open.
-2. Verify whether the five narrative research Markdown deliverables should also be transferred from the local backup.
+2. Review the migrated research reports for internal consistency and ensure their dated findings remain labeled as hypotheses where appropriate.
 3. Verify candidate products against real suppliers, samples, pricing, landed cost and fulfilment.
 4. Map only validated product/service offers to SEO pages and current SERPs.
 5. Complete core website pages, enquiry capture and measurement.
