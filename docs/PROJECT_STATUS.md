@@ -1,0 +1,44 @@
+# Pack4Brand｜Current Project Status
+
+Last reviewed: 2026-12-23
+
+## Project purpose
+
+Build a credible B2B custom-packaging sourcing and coordination business for DTC brands and small businesses, supported by a website that attracts qualified enquiries. Pack4Brand matches customer requirements with suitable China-based suppliers and production routes; it is not automatically the manufacturer.
+
+## Confirmed business rules
+
+- Treat customer requirements as the entry point; do not force every enquiry into a fixed catalogue.
+- No universal MOQ. Confirm MOQ, price, sample, material, print process, lead time, certification, shipping and margin for each specification/supplier/destination.
+- State China-based sourcing/fulfilment accurately. Do not imply overseas manufacturing or local stock where none exists.
+- Prioritize commercially viable products and customer use cases only after supplier capability, quality, landed cost and delivery are checked.
+- Keep research hypotheses distinct from confirmed delivery capabilities.
+
+## Current workstreams
+
+| Workstream | Status | Notes |
+|---|---|---|
+| Business positioning | Baseline established | Sourcing/integration model; detailed offer remains subject to supplier validation. |
+| Brand/design | Baseline established | See `design-context.md`; verify the canonical Figma source link. |
+| Website | In progress | Repository currently contains the deployed homepage `index.html`; implementation/deployment documentation needs reconciliation with the actual hosting route. |
+| SEO | Research baseline established | `seo-growth-brief.md` is current as of 2026-12-22; category and SERP validation are still open. |
+| Market research | Research completed, asset migration incomplete | Dated 2026-12-05; preserve limitations and original data tables. |
+| Social operations | Historical plan/journal migrated | Check live account status before treating dated schedules as current. |
+| AI operations | Operating model drafted | Distinguish designed roles from agents/workflows actually running. |
+
+## Current priority sequence
+
+1. Confirm website CMS/hosting route and align all build/deployment documents.
+2. Complete migration and link verification for the original research deliverables.
+3. Verify candidate products against real suppliers, samples, pricing, landed cost and fulfilment.
+4. Map only validated product/service offers to SEO pages and current SERPs.
+5. Complete core website pages, enquiry capture and measurement.
+6. Review social and AI operating workflows based on actual current usage.
+
+## Open decision
+
+- Final website route: static HTML/site deployed from GitHub to Hostinger, or WordPress/WooCommerce/CMS on Hostinger. Do not rewrite the implementation runbook until this is confirmed.
+
+## Source of truth
+
+This repository is the Pack4Brand project workspace. This file is the concise current-status entry; detailed strategy, research, design, implementation and dated operations remain in their respective documents.
