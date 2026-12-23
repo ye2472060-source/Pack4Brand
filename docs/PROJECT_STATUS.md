@@ -23,8 +23,8 @@ Build a credible B2B custom-packaging sourcing and coordination business for DTC
 | Website | In progress; server deployment not yet working fully | HTML pages are design prototypes, not the production site. Grok Bot recreated the site in WordPress with Elementor and Astra; a Local WP package was uploaded to the server via FTP. The server setup is not fully working and not all pages are complete. A separate public placeholder page exists; do not confuse it with the prototype or the unfinished WordPress site. |
 | SEO | Research baseline established | `seo-growth-brief.md` is current as of 2026-12-22; category and SERP validation are still open. |
 | Market research | Research completed, asset migration incomplete | Dated 2026-12-05; preserve limitations and original data tables. |
-| Social operations | Historical plan/journal migrated | Check live account status before treating dated schedules as current. |
-| AI operations | Operating model drafted | Distinguish designed roles from agents/workflows actually running. |
+| Social operations | Active; Milo-managed | Accounts remain active. Milo independently manages the posting schedule, approximately three posts per week; exact dates are set by Milo. |
+| AI operations | Operating model drafted | Milo and Muse are the same Meta operations role; use “Milo” as the canonical name. Distinguish planned workflows from actually running ones. |
 
 ## Current priority sequence
 
@@ -33,7 +33,7 @@ Build a credible B2B custom-packaging sourcing and coordination business for DTC
 3. Verify candidate products against real suppliers, samples, pricing, landed cost and fulfilment.
 4. Map only validated product/service offers to SEO pages and current SERPs.
 5. Complete core website pages, enquiry capture and measurement.
-6. Review social and AI operating workflows based on actual current usage.
+6. Continue social operations under Milo's autonomous schedule (about three posts weekly); review performance and AI workflows based on actual usage.
 
 ## Open decision
 
