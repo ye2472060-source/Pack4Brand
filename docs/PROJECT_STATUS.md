@@ -20,7 +20,7 @@ Build a credible B2B custom-packaging sourcing and coordination business for DTC
 |---|---|---|
 | Business positioning | Baseline established | Sourcing/integration model; detailed offer remains subject to supplier validation. |
 | Brand/design | Baseline established | See `design-context.md`; verify the canonical Figma source link. |
-| Website | In progress | Repository currently contains the deployed homepage `index.html`; implementation/deployment documentation needs reconciliation with the actual hosting route. |
+| Website | In progress; server deployment not yet working fully | HTML pages are design prototypes, not the production site. Grok Bot recreated the site in WordPress with Elementor and Astra; a Local WP package was uploaded to the server via FTP. The server setup is not fully working and not all pages are complete. A separate public placeholder page exists; do not confuse it with the prototype or the unfinished WordPress site. |
 | SEO | Research baseline established | `seo-growth-brief.md` is current as of 2026-12-22; category and SERP validation are still open. |
 | Market research | Research completed, asset migration incomplete | Dated 2026-12-05; preserve limitations and original data tables. |
 | Social operations | Historical plan/journal migrated | Check live account status before treating dated schedules as current. |
@@ -28,7 +28,7 @@ Build a credible B2B custom-packaging sourcing and coordination business for DTC
 
 ## Current priority sequence
 
-1. Confirm website CMS/hosting route and align all build/deployment documents.
+1. Continue troubleshooting the current WordPress + Elementor + Astra server deployment; keep the longer-term page-building/platform decision open.
 2. Complete migration and link verification for the original research deliverables.
 3. Verify candidate products against real suppliers, samples, pricing, landed cost and fulfilment.
 4. Map only validated product/service offers to SEO pages and current SERPs.
@@ -37,7 +37,7 @@ Build a credible B2B custom-packaging sourcing and coordination business for DTC
 
 ## Open decision
 
-- Current website route (confirmed 2026-12-23): the HTML pages are design/prototype references, not the final production site. Grok Bot used the HTML prototypes to recreate the site in WordPress with Elementor and Astra. A Local WordPress package was uploaded to the server via FTP. The server installation/site is not fully working yet, and the pages are not all complete.
+- Current website implementation (confirmed 2026-12-23): the HTML pages are design/prototype references, not the final production site. Grok Bot used the HTML prototypes to recreate the site in WordPress with Elementor and Astra. A Local WordPress package was uploaded to the server via FTP. The server installation/site is not fully working yet, and the pages are not all complete.
 - Future direction remains undecided. The user has concerns about the friction of creating and maintaining new pages in the current setup. Do not assume a switch to static HTML, WooCommerce, another builder or CMS. Do not rewrite the implementation runbook or recommend a platform change until the user decides.
 - Keep the prototype, recreated WordPress implementation and server deployment as three distinct states; do not describe the HTML prototype as the deployed website.
 
