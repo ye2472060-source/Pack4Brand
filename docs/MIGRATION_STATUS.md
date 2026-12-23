@@ -52,9 +52,8 @@ The separate `DESIGN_-figma.md` file was intentionally not uploaded because it i
 
 Research-document migration is complete. The four Markdown reports and 14 CSV files are present.
 
-## Open checks
+## Remaining external checks
 
-1. Review internal links and cross-document consistency in the four migrated research reports.
-2. Complete repository media/visual asset inventory and copies where needed; Notion file-block references are not repository assets.
-3. Verify the Local WP server upload/install and page completion only when the user provides or authorizes access to the relevant environment.
-4. After the audit is complete, prepare a Notion dashboard consolidation proposal. Do not delete or archive other source pages without explicit approval.
+1. The two early visual-reference images remain in the Notion Media Library; copy them only if they are still useful in future design work. The canonical design specification is already in `docs/design-context.md`.
+2. Verify the Local WP server upload/install and page completion in the hosting/WordPress environment; this repository connection cannot inspect the server state.
+3. The separate Figma design source remains in Figma; the standalone `DESIGN_-figma.md` export was intentionally omitted. The current usable design rules are preserved in `docs/design-context.md`.
