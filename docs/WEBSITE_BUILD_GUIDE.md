@@ -44,9 +44,9 @@ Do not simplify the design into generic rectangular cards. Preserve the editoria
   - Contact — ID 21, slug `contact`
 - The Home draft contains the 12-section structure from the approved design baseline, currently implemented in a custom HTML block with site-level CSS.
 - Seven synced patterns were previously created: Hero, Benefits, Product Grid, Four-Step Process, Materials, FAQ, Quote CTA. Inspect before editing; do not recreate duplicates.
-- The Home page is still Draft. Do not publish pages or change the front-page setting without an explicit launch instruction.
+- The Home page is still Draft. Do not publish pages or change the front-page setting without an explicit launch instruction. The latest homepage QA pass temporarily published the page only to verify rendering, then restored it to Draft; it is not the public root homepage.
 - The homepage enquiry form is currently a visual preview only and does not submit. Do not represent it as a working form.
-- Existing homepage image repetition is a known placeholder issue: the same generated hero image is reused in several cards. Replace these with the user's uploaded media after visually identifying each asset.
+- Existing homepage image repetition is a known placeholder issue: the same generated hero image is reused in several cards. The non-banner image slots now use distinct media-library images as temporary placeholders, per the user's instruction. They are placeholders, not final approved product/category assignments.
 - The connected WordPress media library currently includes recent uploads from 2026-12-24. See the asset index. Image titles and alt text are mostly generic, so inspect the images before assigning roles or writing alt text.
 
 ## Implementation principles
@@ -88,13 +88,11 @@ Follow the factual-claim constraints in `docs/design-context.md` and `AGENTS.md`
 
 ## Immediate next work
 
-1. Visually inspect the newly uploaded media and identify the logo, hero image, product photos and lifestyle/detail photos.
-2. Replace repeated hero-image crops with the correct distinct photos; update alt text descriptively.
-3. Rework the Home draft to better match the prototype's asymmetry, organic color blocks, varied image scales, layered composition and hand-drawn details. Do not reduce it to a clean but generic landing page.
-4. Finish the header/footer and confirm navigation destinations.
-5. Build About and Contact as brand-front pages; then apply flexible templates to Products, product detail and Solutions.
-6. Connect a real enquiry form and email delivery before launch.
-7. Keep all pages Draft until the user explicitly approves launch.
+1. Review the Home draft visually in desktop and mobile previews; adjust proportions and typography against the prototype where needed.
+2. Keep non-banner image slots as placeholders until final imagery is selected; update alt text when the actual subject is confirmed.
+3. Finish About and Contact as brand-front pages; then apply flexible templates to Products, product detail and Solutions.
+4. Connect a real enquiry form and email delivery before launch.
+5. Keep all pages Draft until the user explicitly approves launch.
 
 ## Change logging
 
