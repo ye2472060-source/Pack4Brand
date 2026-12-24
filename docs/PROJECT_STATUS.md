@@ -60,3 +60,14 @@ A separate connected WordPress workspace is now being edited through the WordPre
 - Durable continuation instructions are in `docs/WEBSITE_BUILD_GUIDE.md`.
 
 Keep this connected WordPress workspace distinct from the earlier Local WP + Elementor/Astra deployment record until their relationship is verified. Do not publish or change the front-page setting without explicit launch approval.
+
+
+## Homepage refinement update — 2026-12-25
+
+- The Home draft (ID 15) now uses the 12-section homepage structure from `docs/design-context.md`.
+- The existing banner image remains the hero visual. Other image placements now use distinct images from the connected WordPress media library as temporary visual placeholders, per the user's instruction; do not treat them as final product/category imagery.
+- Additional CSS refinements strengthen the irregular color blocking, asymmetric product layout, layered/rotated gallery, editorial spacing and hand-drawn accents.
+- Product category cards now point to the existing Products page, except Flexible Packaging which points to its existing detail page.
+- A temporary publish-and-preview QA pass returned HTTP 200 and confirmed all 12 content areas, image references and main navigation links render. The page was restored to Draft immediately afterward.
+- The homepage is still Draft and the site reading setting remains `show_on_front=posts`, `page_on_front=0`. It is not the public root homepage.
+- The homepage enquiry panel is still a non-submitting visual preview. The actual Get a Quote page/form workflow remains a separate task.
