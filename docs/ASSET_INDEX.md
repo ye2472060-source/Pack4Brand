@@ -30,7 +30,7 @@ The media library contains user uploads. The inventory below records IDs, filena
 | 31 | `IMG_0270.png` | 1152×864 | To identify |
 | 30 | `image-1.jpeg` | 2240×1120 | To identify |
 | 29 | `image.jpeg` | 2512×816 | To identify |
-| 28 | `90C94D49-A75E-4CDC-8702-D6B002E65F12.png` | 1254×1254 | Possible logo/brand graphic — verify visually |
+| 28 | `90C94D49-A75E-4CDC-8702-D6B002E65F12.png` | 1254×1254 | Confirmed: currently assigned as WordPress site logo and site icon |
 | 24 | `pack4brand-hero-packaging.png` | 1672×941 | Previous generated hero still life; currently used in the Home draft |
 
 ## Direct media URLs
