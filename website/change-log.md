@@ -7,5 +7,5 @@
 | 2026-12-13 | pack4brand.com 占位页上线（GitHub Pages） | 线上 |
 | 2026-12-14 前后 | WordPress.com 预览站建成 | 历史参考，文案旧口径 |
 | 2026-12-23 前后 | Local WP + Elementor/Astra 重建经 FTP 上传 | 未跑通 |
-| 2026-12-25 | Jetpack 连 AI 在 Hostinger 建草稿页 | Avery 判定废稿，不继续 |
+| 2026-12-25 | Jetpack 连 AI 在 Hostinger 建草稿页 | 是否采用待定 |
 | 2026-12-25 | 仓库整体重组：删过时/重复文档，通用知识移知识库仓库 | 本次提交 |

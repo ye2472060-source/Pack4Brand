@@ -10,7 +10,7 @@
 | HTML 原型 | 参考 | 设计/版式参考，文案口径以 README 为准 |
 | WordPress.com 预览站 | 历史参考 | 版式撑开但文案旧口径（Low MOQ 主标题、protective packaging、Trusted by、Fast Turnaround），不可照抄；表单未接通 |
 | Local WP + Elementor/Astra（Grok Bot 重建） | 未跑通 | 经 FTP 上传服务器，部署未完全工作，页面不全 |
-| Hostinger WP 草稿（Jetpack 连 AI，2026-12-25） | **废稿** | Avery 判定不能用，不要在其基础上继续。已知问题：桌面 Hero 窄栏逐词换行、表单视觉预览未接通、无邮箱/WhatsApp、缺 Labels 品类。草稿页 Home/About/Products/Flexible Packaging/Solutions/Get a Quote/Contact 均为 Draft、未设首页 |
+| Hostinger WP 草稿（Jetpack 连 AI，2026-12-25） | 待定 | 是否采用、如何调整等 Avery 决定。已知问题：桌面 Hero 窄栏逐词换行、表单视觉预览未接通、无邮箱/WhatsApp、缺 Labels 品类。草稿页 Home/About/Products/Flexible Packaging/Solutions/Get a Quote/Contact 均为 Draft、未设首页 |
 
 主机：Hostinger WordPress Unlimited 12 个月（多项目共用）已购。域名在 Cloudflare。
 

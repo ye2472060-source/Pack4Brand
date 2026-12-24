@@ -36,7 +36,7 @@
 ## 进行中
 
 - [ ] 社媒冷启动：基线（2026-12-23，数据至 12-21）Views 3、主页访问 7、粉丝 0、互动 0；2026-12-29 两周复盘（补 Reels / 小额投流需 Avery 批准 / 降为背书转 SEO 三选一）
-- [ ] 网站：方法未定。历史版本状态见 [website/implementation.md](website/implementation.md)；2026-12-25 Jetpack AI 草稿已判定废稿
+- [ ] 网站：方法未定。历史版本状态见 [website/implementation.md](website/implementation.md)；现有草稿是否采用待 Avery 决定
 
 ## 待办（AI 可推进）
 

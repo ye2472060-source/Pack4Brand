@@ -18,4 +18,4 @@
 | Footer | 全站页脚 | 品牌、导航、邮箱/WhatsApp、社媒、法律链接 |
 
 规则：同一区块全站只维护一份；改区块先改规范再改实现；不要每页复制粘贴出多个版本。
-历史记录：Hostinger 草稿曾建 7 个 synced patterns（Hero/Benefits/Product Grid/Four-Step/Materials/FAQ/Quote CTA），随废稿作废，不复用。
+历史记录：Hostinger 草稿曾建 7 个 synced patterns（Hero/Benefits/Product Grid/Four-Step/Materials/FAQ/Quote CTA），是否复用随建站决策待定。
