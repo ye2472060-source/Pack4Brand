@@ -44,3 +44,19 @@ Build a credible B2B custom-packaging sourcing and coordination business for DTC
 ## Source of truth
 
 This repository is the Pack4Brand project workspace. This file is the concise current-status entry; detailed strategy, research, design, implementation and dated operations remain in their respective documents.
+
+
+## Connected WordPress workspace update — 2026-12-25
+
+A separate connected WordPress workspace is now being edited through the WordPress connector:
+
+- Site URL: https://icy-snow-caribou-84.hostingersite.com
+- Home (ID 15), About (16), Products (17), Flexible Packaging (18), Solutions (19), Get a Quote (20) and Contact (21) currently exist as Draft pages.
+- Home contains a 12-section HTML-block implementation based on the approved design-context structure. The page is not published and has not been set as the site's front page.
+- Seven synced patterns were previously created for reusable sections. Inspect and reuse them rather than creating duplicates.
+- The Home draft currently reuses one generated hero image across multiple product/gallery/use-case cards. This is a temporary visual placeholder and must be replaced with the correct user-uploaded images after visual identification.
+- The Home enquiry area is a visual preview only; no real submission or email delivery is connected.
+- The media inventory is recorded in `docs/ASSET_INDEX.md`; image subjects and the logo still require visual identification because many media titles are generic.
+- Durable continuation instructions are in `docs/WEBSITE_BUILD_GUIDE.md`.
+
+Keep this connected WordPress workspace distinct from the earlier Local WP + Elementor/Astra deployment record until their relationship is verified. Do not publish or change the front-page setting without explicit launch approval.
