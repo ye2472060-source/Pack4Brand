@@ -36,7 +36,7 @@
 ## 进行中
 
 - [ ] 社媒冷启动：基线（2026-12-23，数据至 12-21）Views 3、主页访问 7、粉丝 0、互动 0；2026-12-29 两周复盘（补 Reels / 小额投流需 Avery 批准 / 降为背书转 SEO 三选一）
-- [ ] 网站：方法未定。历史版本状态见 [website/implementation.md](website/implementation.md)；现有草稿是否采用待 Avery 决定
+- [ ] 网站：正在尝试找到使用 AI 搭建 Hostinger 上 WordPress 主机的站的方法，方法待定。历史版本状态见 [website/implementation.md](website/implementation.md)
 
 ## 待办（AI 可推进）
 
@@ -50,7 +50,7 @@
 - [ ] 上传/确认 Logo 源文件与产品图，填 [assets/asset-library.md](assets/asset-library.md) 的空位
 - [ ] 提供真实供应信息填 [content/supply-facts.md](content/supply-facts.md)：品类、印刷、交期、发货、价格带、拒绝清单
 - [ ] 提供共享 Semrush 与三份关键词表；确认关键词数据库国家（暂按美国）
-- [ ] 决定建站方法（试过的方法都不理想，重新选）
+- [ ] 确认用 AI 搭建 Hostinger WordPress 站的方法（尝试中）
 - [ ] Meta Business Suite 撤销旧排期帖（FB 旧帖仍在每晚 19:00 上线，工具删不了）
 - [ ] IG 类别/联系按钮/显示名、FB 主页信息与封面手动补齐
 - [ ] 本仓库目前是公开的（含研究与社媒资料）：决定是否转私有（注意可能影响占位页 Pages）
