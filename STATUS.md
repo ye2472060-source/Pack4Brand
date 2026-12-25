@@ -1,6 +1,6 @@
 # Pack4Brand 进度总表
 
-更新：2026-12-25。7 阶段 dashboard，项｜状态｜下一步。状态只记事实，未核实不宣称。
+更新：2026-12-26。7 阶段 dashboard，项｜状态｜下一步。状态只记事实，未核实不宣称。
 
 ## 1 · 前期调研
 
@@ -9,7 +9,7 @@
 | 市场调研 [research/](research/README.md) | 已有结论 | 2026-12-05 交付，假设层，随询盘修正 |
 | 客户画像 | 已有 | 多品类 DTC 品牌 |
 | 竞品分析 [research/data](research/README.md) | 已有数据 | 补价格/页面对比 |
-| 关键词调研 | 待输入 | 86 词库已有；等 Semrush + 三份词表验证 |
+| 关键词调研 [content/seo-keyword-research-plan.md](content/seo-keyword-research-plan.md) | 首要任务 | 从头重做：种子词→扩展→竞品差距→SERP→词簇→页面映射→报告；等 Semrush + 三份词表 + 市场确认 |
 | 定位与业务模式 [README](README.md) | 已定版 | 2026-12-14 定版：灵活数量 · 逐单 sourcing · 无统一 MOQ |
 | 品牌与视觉 [design/design-system.md](design/design-system.md) | 已定版 | Logo 2026-12-15 定版；上传 logo 源文件 |
 
@@ -38,7 +38,7 @@
 
 | 项 | 状态 | 下一步 |
 | --- | --- | --- |
-| SEO / GEO [content/seo-and-pages.md](content/seo-and-pages.md) | 未启动 | 2026-12-22 五阶段验证门已定；关键词后定首批页 |
+| SEO / GEO [content/seo-and-pages.md](content/seo-and-pages.md) | 前期启动 | 关键词调研为首要任务（见计划文件）；调研后定首批页 |
 | 内容营销 | 进行中 | 选型教育帖持续 |
 | 社媒运营 IG/FB [social/playbook.md](social/playbook.md) | 冷启动 | 已发 IG 5 条；2026-12-29 复盘 |
 | 社媒开发 | 一轮完成 | 互动池 28 已关注（2026-12-22）· 看回关 |

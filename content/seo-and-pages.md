@@ -1,6 +1,6 @@
 # SEO 与页面规划
 
-更新：2026-12-25（决策基线 2026-12-22）。研究证据见 [../research/](../research/README.md)。
+更新：2026-12-26（决策基线 2026-12-22）。关键词调研任务计划见 [seo-keyword-research-plan.md](seo-keyword-research-plan.md)（2026-12-26 列为首要任务，从头重做）。研究证据见 [../research/](../research/README.md)。
 
 ## 决策
 
